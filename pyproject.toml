@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speech2text-ollama"
+version = "0.1.0"
+description = "Live microphone speech-to-text with optional streamed Ollama responses"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Your Name" }]
+dependencies = [
+  "faster-whisper",
+  "sounddevice",
+  "numpy",
+]
+
+[project.scripts]
+speech2text-ollama = "speech_to_text:main"
