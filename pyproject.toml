@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Live microphone speech-to-text with optional streamed Ollama responses"
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{ name = "Your Name" }]
+authors = [{ name = "RootX" }]
 dependencies = [
   "faster-whisper",
   "sounddevice",
